@@ -1948,7 +1948,7 @@
   },
   "heartbeat": {
     "last_sent_date": "2026-11-29",
-    "checks": 1,
+    "checks": 2,
     "trades_found": 3,
     "errors": 0,
     "errors_today": 6,
