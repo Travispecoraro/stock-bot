@@ -2964,6 +2964,22 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/12/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Home Depot, Inc",
+     "ticker": "HD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "11/29/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Procter & Gamble Company",
+     "ticker": "PG",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "11/29/2026"
     }
    ]
   },
