@@ -5390,6 +5390,91 @@
      "date": "11/29/2026"
     }
    ]
+  },
+  "william r. keating": {
+   "name": "William R. Keating",
+   "events": [
+    {
+     "action": "SELL",
+     "issuer": "Aramark Common Stock",
+     "ticker": "ARMK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "AutoZone, Inc. Common Stock",
+     "ticker": "AZO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Fiserv, Inc. - Common Stock",
+     "ticker": "FISV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Intuit Inc. - Common Stock",
+     "ticker": "INTU",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP KKR & Co. Inc. Common Stock",
+     "ticker": "KKR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Linde plc - Ordinary Shares",
+     "ticker": "LIN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Palo Alto Networks, Inc",
+     "ticker": "PANW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Pepsico, Inc",
+     "ticker": "PEP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Procter & Gamble Company",
+     "ticker": "PG",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "TJX Companies, Inc",
+     "ticker": "TJX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/1/2026"
+    }
+   ]
   }
  }
 }
