@@ -3468,6 +3468,22 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "08/13/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Select Medical Company: Select Medical Description: Healthcare Facilities",
+     "ticker": "",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/04/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "ElementCompany LLC \u2013 WCAS XIV Co-Investors LLC \u2013 Primary Care Parent II, LLC Company: Primary Care Parent II, LLC Description: Joint Venture Healthcare Provider",
+     "ticker": "",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/04/2026"
     }
    ]
   },
@@ -5365,6 +5381,22 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/23/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Pepsico, Inc",
+     "ticker": "PEP",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/3/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Pepsico, Inc",
+     "ticker": "PEP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/3/2026"
     }
    ]
   },
