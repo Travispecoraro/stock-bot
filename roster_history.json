@@ -2709,6 +2709,30 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "08/05/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "AAPL - Apple Inc. - Common Stock",
+     "ticker": "",
+     "value": "$50,001 - $100,000",
+     "period": "",
+     "date": "12/07/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "GOOGL - Alphabet Inc. - Class A Common Stock",
+     "ticker": "",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/07/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "ORCL - Oracle Corporation Common Stock",
+     "ticker": "",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/07/2026"
     }
    ]
   },
@@ -2746,6 +2770,14 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/11/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Procter & Gamble Company",
+     "ticker": "PG",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/4/2026"
     }
    ]
   },
