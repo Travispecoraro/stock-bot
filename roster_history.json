@@ -1491,6 +1491,54 @@
      "value": "$250,001 - $500,000",
      "period": "",
      "date": "08/13/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+     "ticker": "",
+     "value": "$250,001 - $500,000",
+     "period": "",
+     "date": "12/09/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+     "ticker": "",
+     "value": "$100,001 - $250,000",
+     "period": "",
+     "date": "12/09/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+     "ticker": "",
+     "value": "$100,001 - $250,000",
+     "period": "",
+     "date": "12/09/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+     "ticker": "",
+     "value": "$100,001 - $250,000",
+     "period": "",
+     "date": "12/09/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+     "ticker": "",
+     "value": "$500,001 - $1,000,000",
+     "period": "",
+     "date": "12/09/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+     "ticker": "",
+     "value": "$250,001 - $500,000",
+     "period": "",
+     "date": "12/09/2026"
     }
    ]
   },
@@ -5217,6 +5265,30 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/5/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "3M Company Common Stock",
+     "ticker": "MMM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/8/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Apple Inc. - Common Stock",
+     "ticker": "AAPL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/8/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Pfizer, Inc. Common Stock",
+     "ticker": "PFE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/8/2026"
     }
    ]
   },
