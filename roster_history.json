@@ -3116,6 +3116,14 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/29/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "AT&T Inc",
+     "ticker": "T",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/10/2026"
     }
    ]
   },
