@@ -4820,6 +4820,14 @@
      "value": "$500,001 - $1,000,000",
      "period": "",
      "date": "11/20/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Florida State Transportation Revenue Bond Rate/Coupon: 5.0% Matures: 2035-07-01",
+     "ticker": "",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/15/2026"
     }
    ]
   },
@@ -4854,6 +4862,14 @@
      "value": "$15,001 - $50,000",
      "period": "",
      "date": "09/21/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Wells Fargo & Company Common Stock",
+     "ticker": "WFC",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/15/2026"
     }
    ]
   },
@@ -5310,6 +5326,22 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/13/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Citigroup, Inc. Common Stock",
+     "ticker": "C",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/14/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Williams Companies, Inc",
+     "ticker": "WMB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/14/2026"
     }
    ]
   },
