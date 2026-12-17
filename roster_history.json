@@ -5792,6 +5792,19 @@
      "date": "12/2/2026"
     }
    ]
+  },
+  "mark messmer": {
+   "name": "Mark Messmer",
+   "events": [
+    {
+     "action": "SELL",
+     "issuer": "SVB&T CORP",
+     "ticker": "SVBT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/16/2026"
+    }
+   ]
   }
  }
 }
