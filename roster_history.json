@@ -3272,6 +3272,14 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "8/10/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "JT CBIZ, Inc. Common Stock",
+     "ticker": "CBZ",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
     }
    ]
   },
@@ -4438,6 +4446,70 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/10/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Advanced Micro Devices, Inc",
+     "ticker": "AMD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Azenta, Inc. - Common Stock",
+     "ticker": "AZTA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "CarMax Inc",
+     "ticker": "KMX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Coherent Corp",
+     "ticker": "COHR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "LEONARDO SPA ORD",
+     "ticker": "FINMF",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Mosaic Company",
+     "ticker": "MOS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Novartis AG Common Stock",
+     "ticker": "NVS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Tesla, Inc. - Common Stock",
+     "ticker": "TSLA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/15/2026"
     }
    ]
   },
