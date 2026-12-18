@@ -4634,6 +4634,22 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "9/12/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "MasTec, Inc. Common Stock",
+     "ticker": "MTZ",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/17/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Talen Energy Corporation",
+     "ticker": "TLN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/17/2026"
     }
    ]
   },
