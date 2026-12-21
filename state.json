@@ -2005,7 +2005,7 @@
   },
   "heartbeat": {
     "last_sent_date": "2026-12-20",
-    "checks": 2,
+    "checks": 3,
     "trades_found": 0,
     "errors": 1,
     "errors_today": 6,
