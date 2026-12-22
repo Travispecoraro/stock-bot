@@ -4176,6 +4176,270 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "11/17/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Wells Fargo & Company Common Stock",
+     "ticker": "WFC",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Eaton Corporation, PLC Ordinary Shares",
+     "ticker": "ETN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Devon Energy Corporation Common Stock",
+     "ticker": "DVN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Motorola Solutions, Inc. Common Stock",
+     "ticker": "MSI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Vanguard Developed Markets Index Fund - ETF Shares",
+     "ticker": "VEA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Tradr 2X Long SPY Monthly ETF",
+     "ticker": "SPYM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "iShares Core S&P 500 ETF",
+     "ticker": "IVV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Dean Mid Cap Value Fund",
+     "ticker": "DALCX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Microsoft Corporation - Common Stock",
+     "ticker": "MSFT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "State Street SPDR S&P MIDCAP 400 ETF Trust",
+     "ticker": "MDY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "iShares MSCI EAFE ETF",
+     "ticker": "EFA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "iShares Russell 2000 ETF",
+     "ticker": "IWM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Apple Inc. - Common Stock",
+     "ticker": "AAPL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Costco Wholesale Corporation - Common Stock",
+     "ticker": "COST",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "AbbVie Inc. Common Stock",
+     "ticker": "ABBV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Mastercard Incorporated Common Stock",
+     "ticker": "MA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Ecolab Inc. Common Stock",
+     "ticker": "ECL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Tradr 2X Long SPY Monthly ETF",
+     "ticker": "SPYM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "NVIDIA Corporation - Common Stock",
+     "ticker": "NVDA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Tortoise North American Pipeline Fund",
+     "ticker": "TPYP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "iShares CMBS ETF",
+     "ticker": "CMBS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "NEW WORLD FUND INC - Class R-6",
+     "ticker": "RNWGX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Goldman Sachs Access Investment Grade Corporate Bond ETF",
+     "ticker": "GIGB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Janus Henderson Mortgage-Backed Securities ETF",
+     "ticker": "JMBS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Goldman Sachs ActiveBeta(R) Emerging Markets Equity ETF",
+     "ticker": "GEM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "iShares BB Rated Corporate Bond ETF",
+     "ticker": "HYBB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "CVS Health Corporation Common Stock",
+     "ticker": "CVS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Sysco Holdings Corporation Common Stock",
+     "ticker": "SYY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Capital One Financial Corporation Common Stock",
+     "ticker": "COF",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Generac Holdlings Inc. Common Stock",
+     "ticker": "GNRC",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Alibaba Group Holding Limited American Depositary Shares each representing eight Ordinary share",
+     "ticker": "BABA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Alphabet Inc. - Class A Common Stock",
+     "ticker": "GOOGL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "TPYP - Tortoise North American Pipeline Fund",
+     "ticker": "",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
     }
    ]
   },
