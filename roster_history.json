@@ -644,6 +644,30 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "8/27/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "DC Coca-Cola Company",
+     "ticker": "KO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/21/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "DC Palo Alto Networks, Inc",
+     "ticker": "PANW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/21/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Salesforce, Inc. Common Stock",
+     "ticker": "CRM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/21/2026"
     }
    ]
   },
