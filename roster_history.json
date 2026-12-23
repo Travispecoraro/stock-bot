@@ -3509,6 +3509,38 @@
      "value": "$50,001 - $100,000",
      "period": "",
      "date": "10/13/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "JT Coca-Cola Company",
+     "ticker": "KO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "CSX Corporation",
+     "ticker": "CSX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "JT TJX Companies, Inc",
+     "ticker": "TJX",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Visa Inc",
+     "ticker": "V",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/22/2026"
     }
    ]
   },
@@ -6152,6 +6184,1979 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "12/18/2026"
+    }
+   ]
+  },
+  "lucia kay ms mcbath": {
+   "name": "Lucia Kay Ms McBath",
+   "events": [
+    {
+     "action": "BUY",
+     "issuer": "SP 3M Company Common Stock",
+     "ticker": "MMM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP 3M Company Common Stock",
+     "ticker": "MMM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP AbbVie Inc. Common Stock",
+     "ticker": "ABBV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP AbbVie Inc. Common Stock",
+     "ticker": "ABBV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Activision Blizzard, Inc",
+     "ticker": "ATVI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Activision Blizzard, Inc",
+     "ticker": "ATVI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Acuity Inc. Common Stock",
+     "ticker": "AYI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Acuity Inc. Common Stock",
+     "ticker": "AYI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Adobe Inc. - Common Stock",
+     "ticker": "ADBE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Adobe Inc. - Common Stock",
+     "ticker": "ADBE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Adobe Inc. - Common Stock",
+     "ticker": "ADBE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Advanced Micro Devices, Inc",
+     "ticker": "AMD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Advanced Micro Devices, Inc",
+     "ticker": "AMD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Advanced Micro Devices, Inc",
+     "ticker": "AMD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP AIRBUS SE UNSP/ADR",
+     "ticker": "EADSY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP AIRBUS SE UNSP/ADR",
+     "ticker": "EADSY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "AIRBUS SE UNSP/ADR",
+     "ticker": "EADSY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Altria Group, Inc",
+     "ticker": "MO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Altria Group, Inc",
+     "ticker": "MO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Amcor Financial Corp",
+     "ticker": "AFCL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Amcor plc Ordinary Shares",
+     "ticker": "AMCR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP American Tower Corporation",
+     "ticker": "AMT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP American Tower Corporation",
+     "ticker": "AMT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "American Tower Corporation",
+     "ticker": "AMT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP AMETEK, Inc",
+     "ticker": "AME",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP AMETEK, Inc",
+     "ticker": "AME",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "AMETEK, Inc",
+     "ticker": "AME",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Amgen Inc. - Common Stock",
+     "ticker": "AMGN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "ANSYS, Inc. - Common Stock",
+     "ticker": "ANSS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Anthem, Inc",
+     "ticker": "ANTM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Anthem, Inc",
+     "ticker": "ANTM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Apple Inc. - Common Stock",
+     "ticker": "AAPL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Apple Inc. - Common Stock",
+     "ticker": "AAPL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP AT&T Inc",
+     "ticker": "T",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP AT&T Inc",
+     "ticker": "T",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP ATI Inc. Common Stock",
+     "ticker": "ATI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP ATI Inc. Common Stock",
+     "ticker": "ATI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP AutoZone, Inc. Common Stock",
+     "ticker": "AZO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP AutoZone, Inc. Common Stock",
+     "ticker": "AZO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP BAYER AG S/ADR",
+     "ticker": "BAYRY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Biogen Inc. - Common Stock",
+     "ticker": "BIIB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP BlackRock, Inc. Common Stock",
+     "ticker": "BLK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "BlackRock, Inc. Common Stock",
+     "ticker": "BLK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP BlackRock, Inc. Common Stock",
+     "ticker": "BLK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Blackstone Inc. Common Stock",
+     "ticker": "BX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Blackstone Inc. Common Stock",
+     "ticker": "BX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Blackstone Inc. Common Stock",
+     "ticker": "BX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Boeing Company",
+     "ticker": "BA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Boeing Company",
+     "ticker": "BA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Boeing Company",
+     "ticker": "BA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP BYD CO LTD UNSP/ADR",
+     "ticker": "BYDDY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP BYD CO LTD UNSP/ADR",
+     "ticker": "BYDDY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Caterpillar, Inc. Common Stock",
+     "ticker": "CAT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Caterpillar, Inc. Common Stock",
+     "ticker": "CAT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Celestica, Inc. Common Stock",
+     "ticker": "CLS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Celestica, Inc. Common Stock",
+     "ticker": "CLS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Celestica, Inc. Common Stock",
+     "ticker": "CLS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Cencora, Inc. Common Stock",
+     "ticker": "COR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Cencora, Inc. Common Stock",
+     "ticker": "COR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Cencora, Inc. Common Stock",
+     "ticker": "COR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Cencora, Inc. Common Stock",
+     "ticker": "COR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Charles Schwab Corporation",
+     "ticker": "SCHW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Charles Schwab Corporation",
+     "ticker": "SCHW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Charles Schwab Corporation",
+     "ticker": "SCHW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Chubb Limited Common Stock",
+     "ticker": "CB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Ciena Corporation",
+     "ticker": "CIEN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Ciena Corporation",
+     "ticker": "CIEN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Citigroup, Inc. Common Stock",
+     "ticker": "C",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Citigroup, Inc. Common Stock",
+     "ticker": "C",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Clorox Company",
+     "ticker": "CLX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Clorox Company",
+     "ticker": "CLX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Coca-Cola Company",
+     "ticker": "KO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Coca-Cola Company",
+     "ticker": "KO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP ConocoPhillips Common Stock",
+     "ticker": "COP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "ConocoPhillips Common Stock",
+     "ticker": "COP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP ConocoPhillips Common Stock",
+     "ticker": "COP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Copart, Inc. - Common Stock",
+     "ticker": "CPRT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Corpay, Inc. Common Stock",
+     "ticker": "CPAY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Corteva, Inc. Common Stock",
+     "ticker": "CTVA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Corteva, Inc. Common Stock",
+     "ticker": "CTVA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP CRH PLC Ordinary Shares",
+     "ticker": "CRH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "CRH PLC Ordinary Shares",
+     "ticker": "CRH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Crocs, Inc. - Common Stock",
+     "ticker": "CROX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Crown Holdings, Inc",
+     "ticker": "CCK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Cummins Inc. Common Stock",
+     "ticker": "CMI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP DBA Sempra Common Stock",
+     "ticker": "SRE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP DBA Sempra Common Stock",
+     "ticker": "SRE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Diageo plc Common Stock",
+     "ticker": "DEO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Dow Inc. Common Stock",
+     "ticker": "DOW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Duke Energy Corporation",
+     "ticker": "DUK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Duke Energy Corporation",
+     "ticker": "DUK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP eBay Inc. - Common Stock",
+     "ticker": "EBAY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP eBay Inc. - Common Stock",
+     "ticker": "EBAY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Elastic N.V. Ordinary Shares",
+     "ticker": "ESTC",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Equifax, Inc. Common Stock",
+     "ticker": "EFX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Equifax, Inc. Common Stock",
+     "ticker": "EFX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Equinix, Inc. - Common Stock",
+     "ticker": "EQIX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Equinix, Inc. - Common Stock",
+     "ticker": "EQIX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Equinor ASA",
+     "ticker": "EQNR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Equinor ASA",
+     "ticker": "EQNR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Estee Lauder Companies, Inc",
+     "ticker": "EL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Estee Lauder Companies, Inc",
+     "ticker": "EL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Evergy, Inc. - Common Stock",
+     "ticker": "EVRG",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Evergy, Inc. - Common Stock",
+     "ticker": "EVRG",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Eversource Energy",
+     "ticker": "ES",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Fabrinet Ordinary Shares",
+     "ticker": "FN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Fabrinet Ordinary Shares",
+     "ticker": "FN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Fiserv, Inc. - Common Stock",
+     "ticker": "FISV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Flex Ltd. - Ordinary Shares",
+     "ticker": "FLEX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Gartner, Inc. Common Stock",
+     "ticker": "IT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Gartner, Inc. Common Stock",
+     "ticker": "IT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP GE Aerospace Common Stock",
+     "ticker": "GE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "GE Aerospace Common Stock",
+     "ticker": "GE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Genpact Limited Common Stock",
+     "ticker": "G",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Genpact Limited Common Stock",
+     "ticker": "G",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Goldman Sachs Group, Inc",
+     "ticker": "GS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Goldman Sachs Group, Inc",
+     "ticker": "GS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Home Depot, Inc",
+     "ticker": "HD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Home Depot, Inc",
+     "ticker": "HD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Honeywell International Inc",
+     "ticker": "HON",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Honeywell International Inc",
+     "ticker": "HON",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP HubSpot, Inc. Common Stock",
+     "ticker": "HUBS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Humana Inc. Common Stock",
+     "ticker": "HUM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Humana Inc. Common Stock",
+     "ticker": "HUM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Intuit Inc. - Common Stock",
+     "ticker": "INTU",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Intuit Inc. - Common Stock",
+     "ticker": "INTU",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Invesco Ltd Common Stock",
+     "ticker": "IVZ",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Iron Mountain Incorporated",
+     "ticker": "IRM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP KBR, Inc. Common Stock",
+     "ticker": "KBR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Kenvue Inc. Common Stock",
+     "ticker": "KVUE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP KeyCorp Common Stock",
+     "ticker": "KEY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP KKR & Co. Inc. Common Stock",
+     "ticker": "KKR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "KKR & Co. Inc. Common Stock",
+     "ticker": "KKR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Kroger Company",
+     "ticker": "KR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Linde plc - Ordinary Shares",
+     "ticker": "LIN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Maximus, Inc. Common Stock",
+     "ticker": "MMS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Maximus, Inc. Common Stock",
+     "ticker": "MMS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Meta Platforms, Inc. - Class A",
+     "ticker": "FB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Meta Platforms, Inc. - Class A",
+     "ticker": "FB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Morgan Stanley Common Stock",
+     "ticker": "MS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Morgan Stanley Common Stock",
+     "ticker": "MS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Mosaic Company",
+     "ticker": "MOS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "MSCI Inc. Common Stock",
+     "ticker": "MSCI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "MSCI Inc. Common Stock",
+     "ticker": "MSCI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP MSCI Inc. Common Stock",
+     "ticker": "MSCI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Natera, Inc. - Common Stock",
+     "ticker": "NTRA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Netflix, Inc. - Common Stock",
+     "ticker": "NFLX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Netflix, Inc. - Common Stock",
+     "ticker": "NFLX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Netflix, Inc. - Common Stock",
+     "ticker": "NFLX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Newmont Corporation",
+     "ticker": "NEM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Newmont Corporation",
+     "ticker": "NEM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Nike, Inc. Common Stock",
+     "ticker": "NKE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Nike, Inc. Common Stock",
+     "ticker": "NKE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Nike, Inc. Common Stock",
+     "ticker": "NKE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "NortonLifeLock Inc",
+     "ticker": "NLOK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Nutrien Ltd. Common Shares",
+     "ticker": "NTR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP ONEOK, Inc. Common Stock",
+     "ticker": "OKE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP ONEOK, Inc. Common Stock",
+     "ticker": "OKE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Oshkosh Corporation",
+     "ticker": "OSK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Oshkosh Corporation",
+     "ticker": "OSK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Oshkosh Corporation",
+     "ticker": "OSK",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Ovintiv Inc",
+     "ticker": "OVV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Ovintiv Inc",
+     "ticker": "OVV",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Palo Alto Networks, Inc",
+     "ticker": "PANW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Palo Alto Networks, Inc",
+     "ticker": "PANW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Pentair plc. Ordinary Share",
+     "ticker": "PNR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Pentair plc. Ordinary Share",
+     "ticker": "PNR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Pepsico, Inc",
+     "ticker": "PEP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP PepsiCo, Inc. - Common Stock",
+     "ticker": "PEP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP PepsiCo, Inc. - Common Stock",
+     "ticker": "PEP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Pfizer, Inc. Common Stock",
+     "ticker": "PFE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Pfizer, Inc. Common Stock",
+     "ticker": "PFE",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Procter & Gamble Company",
+     "ticker": "PG",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Procter & Gamble Company",
+     "ticker": "PG",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Progressive Corporation",
+     "ticker": "PGR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Progressive Corporation",
+     "ticker": "PGR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Progressive Corporation",
+     "ticker": "PGR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Progressive Corporation",
+     "ticker": "PGR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Prologis, Inc. Common Stock",
+     "ticker": "PLD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Prologis, Inc. Common Stock",
+     "ticker": "PLD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Prologis, Inc. Common Stock",
+     "ticker": "PLD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Prologis, Inc. Common Stock",
+     "ticker": "PLD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "PVH Corp. Common Stock",
+     "ticker": "PVH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "PVH Corp. Common Stock",
+     "ticker": "PVH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP PVH Corp. Common Stock",
+     "ticker": "PVH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Raytheon Company",
+     "ticker": "RTN",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "RH Common Stock",
+     "ticker": "RH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP RH Common Stock",
+     "ticker": "RH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP RH Common Stock",
+     "ticker": "RH",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Rollins, Inc. Common Stock",
+     "ticker": "ROL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Rollins, Inc. Common Stock",
+     "ticker": "ROL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Roper Technologies, Inc",
+     "ticker": "ROP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Roper Technologies, Inc",
+     "ticker": "ROP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Salesforce, Inc. Common Stock",
+     "ticker": "CRM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Salesforce, Inc. Common Stock",
+     "ticker": "CRM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Salesforce, Inc. Common Stock",
+     "ticker": "CRM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP SAP SE ADS",
+     "ticker": "SAP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP SAP SE ADS",
+     "ticker": "SAP",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Sherwin-Williams Company",
+     "ticker": "SHW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Sherwin-Williams Company",
+     "ticker": "SHW",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Southern Company",
+     "ticker": "SO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Southern Company",
+     "ticker": "SO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Southern Company",
+     "ticker": "SO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Tapestry, Inc. Common Stock",
+     "ticker": "TPR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Tapestry, Inc. Common Stock",
+     "ticker": "TPR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Tapestry, Inc. Common Stock",
+     "ticker": "TPR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Teradyne, Inc. - Common Stock",
+     "ticker": "TER",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Teradyne, Inc. - Common Stock",
+     "ticker": "TER",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Tesla, Inc. - Common Stock",
+     "ticker": "TSLA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Tesla, Inc. - Common Stock",
+     "ticker": "TSLA",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Textron Inc. Common Stock",
+     "ticker": "TXT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP The Cigna Group Common Stock",
+     "ticker": "CI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "The Cigna Group Common Stock",
+     "ticker": "CI",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP The Cooper Companies, Inc",
+     "ticker": "COO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP TJX Companies, Inc",
+     "ticker": "TJX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP T-Mobile US, Inc",
+     "ticker": "TMUS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP TopBuild Corp. Common Stock",
+     "ticker": "BLD",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Trane Technologies plc",
+     "ticker": "TT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Trane Technologies plc",
+     "ticker": "TT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Trane Technologies plc",
+     "ticker": "TT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Trane Technologies plc",
+     "ticker": "TT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP TransUnion Common Stock",
+     "ticker": "TRU",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP U.S. Bancorp Common Stock",
+     "ticker": "USB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP U.S. Bancorp Common Stock",
+     "ticker": "USB",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP UCB SA UNSP/ADR",
+     "ticker": "UCBJY",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Vaxcyte, Inc. - Common Stock",
+     "ticker": "PCVX",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Ventas, Inc. Common Stock",
+     "ticker": "VTR",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Viatris Inc. - Common Stock",
+     "ticker": "VTRS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Visa Inc",
+     "ticker": "V",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Visa Inc",
+     "ticker": "V",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Vistra Corp. Common Stock",
+     "ticker": "VST",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Vistra Corp. Common Stock",
+     "ticker": "VST",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Vulcan Materials Company",
+     "ticker": "VMC",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Vulcan Materials Company",
+     "ticker": "VMC",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Vulcan Materials Company",
+     "ticker": "VMC",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Vulcan Materials Company",
+     "ticker": "VMC",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Walmart Inc. - Common Stock",
+     "ticker": "WMT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Walmart Inc. Common Stock",
+     "ticker": "WMT",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Walt Disney Company",
+     "ticker": "DIS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Walt Disney Company",
+     "ticker": "DIS",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "SP Watsco, Inc. Common Stock",
+     "ticker": "WSO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Watsco, Inc. Common Stock",
+     "ticker": "WSO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Watsco, Inc. Common Stock",
+     "ticker": "WSO",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "SP Yum! Brands, Inc",
+     "ticker": "YUM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Yum! Brands, Inc",
+     "ticker": "YUM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
+    },
+    {
+     "action": "SELL",
+     "issuer": "Yum! Brands, Inc",
+     "ticker": "YUM",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/22/2026"
     }
    ]
   }
