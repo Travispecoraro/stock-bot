@@ -2565,7 +2565,7 @@
   },
   "heartbeat": {
     "last_sent_date": "2026-12-24",
-    "checks": 1,
+    "checks": 2,
     "trades_found": 0,
     "errors": 0,
     "errors_today": 6,
@@ -14843,19 +14843,6 @@
         "side": "buy",
         "amount": "$1,001 - $15,000",
         "owner": "",
-        "transaction_date": "11/19/2025",
-        "disclosure_date": "12/22/2026",
-        "link": "",
-        "logged": "2026-12-23"
-      },
-      {
-        "chamber": "House",
-        "person": "Lucia Kay Ms McBath",
-        "ticker": "COR",
-        "asset": "SP Cencora, Inc. Common Stock",
-        "side": "buy",
-        "amount": "$1,001 - $15,000",
-        "owner": "",
         "transaction_date": "12/02/2025",
         "disclosure_date": "12/22/2026",
         "link": "",
@@ -15546,19 +15533,6 @@
         "amount": "$1,001 - $15,000",
         "owner": "",
         "transaction_date": "12/02/2025",
-        "disclosure_date": "12/22/2026",
-        "link": "",
-        "logged": "2026-12-23"
-      },
-      {
-        "chamber": "House",
-        "person": "Lucia Kay Ms McBath",
-        "ticker": "ROL",
-        "asset": "SP Rollins, Inc. Common Stock",
-        "side": "buy",
-        "amount": "$1,001 - $15,000",
-        "owner": "",
-        "transaction_date": "11/19/2025",
         "disclosure_date": "12/22/2026",
         "link": "",
         "logged": "2026-12-23"
