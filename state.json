@@ -2565,7 +2565,7 @@
   },
   "heartbeat": {
     "last_sent_date": "2026-12-25",
-    "checks": 1,
+    "checks": 2,
     "trades_found": 0,
     "errors": 0,
     "errors_today": 6,
@@ -8416,19 +8416,6 @@
       {
         "chamber": "Senate",
         "person": "John Boozman",
-        "ticker": "RNWGX",
-        "asset": "NEW WORLD FUND INC - Class R-6",
-        "side": "sell",
-        "amount": "$1,001 - $15,000",
-        "owner": "Joint",
-        "transaction_date": "11/20/2025",
-        "disclosure_date": "08/24/2026",
-        "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/",
-        "logged": "2026-08-24"
-      },
-      {
-        "chamber": "Senate",
-        "person": "John Boozman",
         "ticker": "LLY",
         "asset": "Eli Lilly and Company",
         "side": "sell",
@@ -8461,32 +8448,6 @@
         "amount": "$1,001 - $15,000",
         "owner": "Joint",
         "transaction_date": "11/21/2025",
-        "disclosure_date": "08/24/2026",
-        "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/",
-        "logged": "2026-08-24"
-      },
-      {
-        "chamber": "Senate",
-        "person": "John Boozman",
-        "ticker": "EFA",
-        "asset": "iShares MSCI EAFE ETF",
-        "side": "sell",
-        "amount": "$1,001 - $15,000",
-        "owner": "Joint",
-        "transaction_date": "11/20/2025",
-        "disclosure_date": "08/24/2026",
-        "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/",
-        "logged": "2026-08-24"
-      },
-      {
-        "chamber": "Senate",
-        "person": "John Boozman",
-        "ticker": "GEM",
-        "asset": "Goldman Sachs ActiveBeta Emerging Markets Equity E",
-        "side": "sell",
-        "amount": "$1,001 - $15,000",
-        "owner": "Joint",
-        "transaction_date": "11/20/2025",
         "disclosure_date": "08/24/2026",
         "link": "https://efdsearch.senate.gov/search/view/ptr/51455bcd-4966-4e77-b481-09897ada81ae/",
         "logged": "2026-08-24"
