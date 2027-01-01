@@ -126,7 +126,8 @@ def main():
     snapshot = build_snapshot(state, config)
     mention = ""
     if config.get("discord", {}).get("mention_on_heartbeat"):
-        uid = str(config["discord"].get("user_id", "")).strip()
+        uid = (os.environ.get("DISCORD_USER_ID", "").strip()
+               or str(config["discord"].get("user_id", "")).strip())
         if uid.isdigit():
             mention = f"<@{uid}>"
 

@@ -29,8 +29,8 @@ filters:
                              #   roster = only politicians in roster.yaml
 
 discord:
-  user_id: "799000426623139850"   # Right-click yourself -> Copy User ID
-                                             # (requires Developer Mode in Discord settings)
+  user_id: ""                # Leave blank. Put your ID in the DISCORD_USER_ID secret
+                             # so it is not public.
   mention_on_trade: true     # @you on trade alerts
   mention_on_heartbeat: false # @you on the daily heartbeat (usually annoying)
 

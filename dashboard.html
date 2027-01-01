@@ -57,6 +57,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(18,19,22,.9);backdrop-fi
 .perfline{fill:none;stroke:var(--buy);stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
 .perfline.down{stroke:var(--sell)}
 .perffill{opacity:.10}
+.perfbench{fill:none;stroke:currentColor;opacity:.45;stroke-width:1.5;stroke-dasharray:5 4}
 .perfmembers{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 60px}
 .perfmem{display:inline-flex;align-items:center;gap:7px;font-family:var(--mono);font-size:11.5px;
   padding:5px 10px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--mut)}
@@ -363,7 +364,7 @@ header{position:sticky;top:0;z-index:40;background:rgba(18,19,22,.9);backdrop-fi
 
   <div class="page hidden" id="page-perf">
     <div class="section-eyebrow" style="margin-top:30px">Performance <span class="n">tracked portfolio as an index</span></div>
-    <p class="pfnote">Equal-weight index of every name the tracked people currently hold, base <b>100</b>. A stock joins at its first disclosed buy and stops counting the day its holders are net-out (index-style: history stays, tracking stops). Congressional filings disclose dollar <b>ranges</b>, not exact sizes — net-long status is computed from range <b>midpoints</b>, so membership is an estimate where ranges are wide.</p>
+    <p class="pfnote">Equal-weight index of every name the tracked people currently hold, base <b>100</b>. A stock joins at its first disclosed buy and stops counting the day its holders are net-out (index-style: history stays, tracking stops). Congressional filings disclose dollar <b>ranges</b>, not exact sizes — net-long status is computed from range <b>midpoints</b>, so membership is an estimate where ranges are wide. Trades count from the day they <b>happened</b>, which is before they were made public, so this is not a return anyone could have earned by following the filings.</p>
     <div class="pfstats" id="perfstats"></div>
     <div class="pfmetric" id="perfrange"></div>
     <div class="perfchart" id="perfchart"><div class="emptyrow">Loading performance…</div></div>
@@ -1126,7 +1127,12 @@ function renderPerf(){
   // svg line chart
   const W=760,H=260,PL=44,PR=8,PT=10,PB=24;
   const xs=s.map((_,i)=>i), n=s.length;
-  const vals=s.map(p=>p[1]);
+  // benchmark, rescaled so both lines start together in the chosen range
+  const bm=perfData.benchmark, bmap=new Map((bm&&bm.series)||[]);
+  const b0=s.findIndex(p=>bmap.has(p[0]));
+  const bk=b0<0?0:s[b0][1]/bmap.get(s[b0][0]);
+  const bpts=b0<0?[]:s.map((p,i)=>[i,bmap.has(p[0])?bmap.get(p[0])*bk:null]).filter(p=>p[1]!==null);
+  const vals=s.map(p=>p[1]).concat(bpts.map(p=>p[1]));
   let lo=Math.min(...vals), hi=Math.max(...vals);
   if(hi-lo<1e-9){lo-=1;hi+=1}
   const pad=(hi-lo)*0.06; lo-=pad; hi+=pad;
@@ -1149,8 +1155,14 @@ function renderPerf(){
     ${grid}
     <polygon class="perffill" points="${fill}" fill="${col}"></polygon>
     <polyline class="perfline${up?'':' down'}" points="${pts}"></polyline>
+    ${bpts.length>1?`<polyline class="perfbench" points="${bpts.map(p=>X(p[0]).toFixed(1)+','+Y(p[1]).toFixed(1)).join(' ')}"></polyline>`:''}
     ${labels}
   </svg>`;
+
+  if(bpts.length>1){
+    const br=(bpts[bpts.length-1][1]/bpts[0][1]-1)*100;
+    stats.innerHTML+=`<span>dashed: ${esc(bm.symbol)} <b>${(br>=0?'+':'')+br.toFixed(2)}%</b></span>`;
+  }else stats.innerHTML+='<span>benchmark unavailable</span>';
 
   // member chips
   const mem=(perfData.members||[]).slice()

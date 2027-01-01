@@ -23,30 +23,32 @@ Output: perf.json  (committed by the workflow, read by the dashboard)
     "active": 7, "exited": 2
   }
 
-Price source: Stooq (stooq.com) — free daily CSVs, no API key, no auth.
-One request per ticker per run; polite 0.3s spacing. If a ticker's prices
-can't be fetched it is skipped (logged) rather than failing the run.
+Price source: Yahoo Finance's public chart endpoint — daily closes adjusted for
+splits and dividends, no API key. (Stooq was used until it put its CSVs behind a
+browser check.) One request per ticker per run; polite 0.3s spacing. If a
+ticker's prices can't be fetched it is skipped and logged. If NOTHING can be
+priced, the last good perf.json is kept and the run shows a warning, so a dead
+source can't silently blank the chart.
 
 Run: python prices.py    (after monitor.py / insiders.py in the workflow)
 """
 
 import json
-import io
 import os
 import re
 import sys
 import time
-import csv
 from datetime import datetime, timedelta, timezone
 
 import requests
 
 STATE_FILE = "state.json"
 OUT_FILE = "perf.json"
-LOOKBACK_DAYS = 220           # price history window (~10 months of sessions)
-MAX_TICKERS = 60              # safety cap per run
+LOOKBACK_DAYS = 220           # price history window, in calendar days
+MAX_TICKERS = 200             # safety cap per run; newest positions win
 
-STOOQ = "https://stooq.com/q/d/l/?s={sym}&d1={d1}&d2={d2}&i=d"
+YAHOO = ("https://query1.finance.yahoo.com/v8/finance/chart/{sym}"
+         "?period1={p1}&period2={p2}&interval=1d")
 UA = {"User-Agent": "stock-bot personal project"}
 
 
@@ -153,10 +155,29 @@ def membership_windows(trades):
 
 
 # ── prices ─────────────────────────────────────────────────────────────
+def parse_chart(text):
+    """Yahoo chart JSON -> {date: close}, preferring the adjusted close."""
+    res = (json.loads(text)["chart"]["result"] or [None])[0]
+    if not res:
+        return {}
+    offset = (res.get("meta") or {}).get("gmtoffset") or 0   # exchange-local day
+    ind = res.get("indicators") or {}
+    closes = ((ind.get("adjclose") or [{}])[0].get("adjclose")
+              or (ind.get("quote") or [{}])[0].get("close") or [])
+    out = {}
+    for ts, c in zip(res.get("timestamp") or [], closes):
+        if c and c > 0:                                      # holidays are null
+            out[datetime.fromtimestamp(ts + offset, timezone.utc).date()] = float(c)
+    return out
+
+
 def fetch_prices(ticker, d1, d2, fetch=None):
-    """Daily closes from Stooq -> {date: close}. Empty dict on any failure."""
-    sym = ticker.lower() + ".us"
-    url = STOOQ.format(sym=sym, d1=d1.strftime("%Y%m%d"), d2=d2.strftime("%Y%m%d"))
+    """Daily closes -> {date: close}. Empty dict on any failure."""
+    def epoch(d):
+        return int(datetime(d.year, d.month, d.day, tzinfo=timezone.utc).timestamp())
+
+    sym = ticker.upper().replace(".", "-").replace("/", "-")  # BRK.B -> BRK-B
+    url = YAHOO.format(sym=sym, p1=epoch(d1), p2=epoch(d2 + timedelta(days=1)))
     try:
         if fetch:
             text = fetch(url)
@@ -164,19 +185,27 @@ def fetch_prices(ticker, d1, d2, fetch=None):
             r = requests.get(url, headers=UA, timeout=20)
             r.raise_for_status()
             text = r.text
-        out = {}
-        for row in csv.DictReader(io.StringIO(text)):
-            d = pdate(row.get("Date"))
-            try:
-                c = float(row.get("Close") or 0)
-            except ValueError:
-                continue
-            if d and c > 0:
-                out[d] = c
-        return out
+        return parse_chart(text)
     except Exception as e:
         print(f"prices: {ticker} fetch failed ({e})")
         return {}
+
+
+def pick_tickers(windows, limit=MAX_TICKERS):
+    """Every ticker, or the most recently opened ones if there are too many."""
+    if len(windows) <= limit:
+        return sorted(windows)
+    print(f"::warning::prices: {len(windows)} tickers, using the newest {limit}")
+    newest = sorted(windows, key=lambda tk: windows[tk][-1][0], reverse=True)
+    return sorted(newest[:limit])
+
+
+def has_index(path):
+    try:
+        with open(path) as f:
+            return bool(json.load(f).get("index"))
+    except (FileNotFoundError, json.JSONDecodeError):
+        return False
 
 
 # ── the index ──────────────────────────────────────────────────────────
@@ -262,7 +291,7 @@ def run(fetch=None, state=None, out_file=OUT_FILE):
 
     today = datetime.now(timezone.utc).date()
     d1 = today - timedelta(days=LOOKBACK_DAYS)
-    tickers = sorted(windows)[:MAX_TICKERS]
+    tickers = pick_tickers(windows)
 
     prices = {}
     for tk in tickers:
@@ -271,6 +300,11 @@ def run(fetch=None, state=None, out_file=OUT_FILE):
             prices[tk] = p
         time.sleep(0 if fetch else 0.3)
     print(f"prices: {len(prices)}/{len(tickers)} tickers priced")
+    if not prices:
+        print("::warning::prices: no ticker could be priced; is the source down?")
+        if has_index(out_file):
+            print("prices: keeping the last good perf.json")
+            return 0
 
     series, per = build_index({k: windows[k] for k in prices}, prices)
 

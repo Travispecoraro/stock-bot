@@ -144,7 +144,9 @@ def discord_post(payload: dict) -> None:
 
 
 def mention(cfg: dict) -> str:
-    uid = str(cfg["discord"].get("user_id", "")).strip()
+    # Prefer the secret: an ID in config.yaml is visible to anyone in a public repo.
+    uid = (os.environ.get("DISCORD_USER_ID", "").strip()
+           or str(cfg["discord"].get("user_id", "")).strip())
     if uid and uid.isdigit():
         return f"<@{uid}>"
     return ""

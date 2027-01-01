@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest>=8
+reportlab>=4     # builds the sample House PDF in tests/test_congress.py
