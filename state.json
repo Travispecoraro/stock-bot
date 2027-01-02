@@ -2587,7 +2587,7 @@
   },
   "heartbeat": {
     "last_sent_date": "2027-01-01",
-    "checks": 2,
+    "checks": 3,
     "trades_found": 5,
     "errors": 0,
     "errors_today": 6,
