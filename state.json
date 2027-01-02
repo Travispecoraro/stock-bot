@@ -2292,7 +2292,12 @@
     "11b7abf61fdf844047ed5a2b",
     "1453fd2eed9d30caf6d2df00",
     "ebc4ec94b030c73be48da4d4",
-    "74051283ed6613705ec04ac0"
+    "74051283ed6613705ec04ac0",
+    "b288ff52544e5649241a81d1",
+    "4fc1e165e6646a6713b2fa71",
+    "074ae9331fc1294ad8309bd0",
+    "785ab94b8d87d395b298d063",
+    "3c0e5b4beb3159ff13ff254f"
   ],
   "seen_filings": [
     "https://efdsearch.senate.gov/search/view/ptr/392ac3e5-07f6-4f8c-840f-84e9066ffb29/",
@@ -2582,8 +2587,8 @@
   },
   "heartbeat": {
     "last_sent_date": "2027-01-01",
-    "checks": 1,
-    "trades_found": 0,
+    "checks": 2,
+    "trades_found": 5,
     "errors": 0,
     "errors_today": 6,
     "pinged_today": 20
@@ -15956,6 +15961,71 @@
         "disclosure_date": "12/30/2026",
         "link": "https://efdsearch.senate.gov/search/view/ptr/3018731b-fdd3-4f8a-9646-62d4a653b979/",
         "logged": "2026-12-30"
+      },
+      {
+        "chamber": "House",
+        "person": "Cleo Fields",
+        "ticker": "AMD",
+        "asset": "Advanced Micro Devices, Inc",
+        "side": "buy",
+        "amount": "$15,001 - $50,000",
+        "owner": "",
+        "transaction_date": "11/13/2026",
+        "disclosure_date": "12/31/2026",
+        "link": "",
+        "logged": "2027-01-02"
+      },
+      {
+        "chamber": "House",
+        "person": "Cleo Fields",
+        "ticker": "AMD",
+        "asset": "Advanced Micro Devices, Inc",
+        "side": "buy",
+        "amount": "$15,001 - $50,000",
+        "owner": "",
+        "transaction_date": "11/17/2026",
+        "disclosure_date": "12/31/2026",
+        "link": "",
+        "logged": "2027-01-02"
+      },
+      {
+        "chamber": "House",
+        "person": "Cleo Fields",
+        "ticker": "AAPL",
+        "asset": "Apple Inc. - Common Stock",
+        "side": "buy",
+        "amount": "$1,001 - $15,000",
+        "owner": "",
+        "transaction_date": "11/16/2026",
+        "disclosure_date": "12/31/2026",
+        "link": "",
+        "logged": "2027-01-02"
+      },
+      {
+        "chamber": "House",
+        "person": "Cleo Fields",
+        "ticker": "AAPL",
+        "asset": "Apple Inc. - Common Stock",
+        "side": "buy",
+        "amount": "$15,001 - $50,000",
+        "owner": "",
+        "transaction_date": "12/01/2026",
+        "disclosure_date": "12/31/2026",
+        "link": "",
+        "logged": "2027-01-02"
+      },
+      {
+        "chamber": "House",
+        "person": "Cleo Fields",
+        "ticker": "NFLX",
+        "asset": "Netflix, Inc. - Common Stock",
+        "side": "buy",
+        "amount": "$15,001 - $50,000",
+        "owner": "",
+        "transaction_date": "11/19/2026",
+        "disclosure_date": "12/31/2026",
+        "link": "",
+        "logged": "2027-01-02"
       }
     ],
     "alerted_clusters": [],
@@ -16526,7 +16596,9 @@
       "20038106",
       "20038077",
       "20038113",
-      "20038123"
+      "20038123",
+      "20036842",
+      "9116458"
     ]
   },
   "activists": {

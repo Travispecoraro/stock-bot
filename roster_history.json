@@ -4585,6 +4585,38 @@
      "value": "$1,001 - $15,000",
      "period": "",
      "date": "10/1/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Advanced Micro Devices, Inc",
+     "ticker": "AMD",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/31/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Apple Inc. - Common Stock",
+     "ticker": "AAPL",
+     "value": "$1,001 - $15,000",
+     "period": "",
+     "date": "12/31/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Apple Inc. - Common Stock",
+     "ticker": "AAPL",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/31/2026"
+    },
+    {
+     "action": "BUY",
+     "issuer": "Netflix, Inc. - Common Stock",
+     "ticker": "NFLX",
+     "value": "$15,001 - $50,000",
+     "period": "",
+     "date": "12/31/2026"
     }
    ]
   },
